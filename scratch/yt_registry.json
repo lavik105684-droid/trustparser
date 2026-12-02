@@ -2494,5 +2494,17 @@
     "url": "https://www.youtube.com/watch?v=TbT4txUzu9E",
     "is_short": false,
     "status": "pending_upload"
+  },
+  "PP8dYDXkobs": {
+    "title": "5 Claude AI Side Hustles You Can REALISTICALLY Do On The Weekends",
+    "url": "https://www.youtube.com/watch?v=PP8dYDXkobs",
+    "is_short": false,
+    "status": "pending_upload"
+  },
+  "FSdZ2FSLYhM": {
+    "title": "Build an AI Agent That Posts YouTube Shorts Automatically (Copy Me)",
+    "url": "https://www.youtube.com/watch?v=FSdZ2FSLYhM",
+    "is_short": true,
+    "status": "pending_upload"
   }
 }
